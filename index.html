@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist Interaktif dengan Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Playlist</h1>
+
+    <div class="playlist-container">
+        
+        <!-- Kartu 1 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/wte.mp3">
+            <div class="image-container">
+                <img src="gambar/foto1.jpg" alt="Start of Something New">
+                <!-- Wadah animasi gelombang suara menimpa di atas foto -->
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Bad</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/rndc.mp3">
+            <div class="image-container">
+                <img src="gambar/foto2.jpg" alt="What I've been looking for">
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Raindance</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/rsht.mp3">
+            <div class="image-container">
+                <img src="gambar/foto3.jpg" alt="Can I Have This Dance">
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Risalah Hati</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+        <!-- Kartu 4 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/no1partyantm.mp3">
+            <div class="image-container">
+                <img src="gambar/foto4.jpg" alt="Breaking Free">
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">No.1 Party Anthem</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+        <!-- Kartu 5 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/giveme.mp3">
+            <div class="image-container">
+                <img src="gambar/foto5.jpg" alt="You are the Music In Me">
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Give Me Your Forever</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+        <!-- Kartu 6 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/menceritakanmu.mp3">
+            <div class="image-container">
+                <img src="gambar/foto6.jpg" alt="Right Here, Right Now">
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Menceritaknmu</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+
+            <!-- Kartu 7 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/ify.mp3">
+            <div class="image-container">
+                <img src="gambar/foto7.jpg" alt="Start of Something New">
+                <!-- Wadah animasi gelombang suara menimpa di atas foto -->
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Until I Found You</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+        
+                    <!-- Kartu 8 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/sempurna.mp3">
+            <div class="image-container">
+                <img src="gambar/foto8.jpg" alt="Start of Something New">
+                <!-- Wadah animasi gelombang suara menimpa di atas foto -->
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Sempurna</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+    
+            <!-- Kartu 9 -->
+        <div class="track-card" tabindex="0" onclick="playMusic(this)" data-audio="audio/akad.mp3">
+            <div class="image-container">
+                <img src="gambar/foto9.jpg" alt="Start of Something New">
+                <!-- Wadah animasi gelombang suara menimpa di atas foto -->
+                <div class="sound-wave">
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="track-title">Akad</div>
+            <div class="time-display">0:00 / 0:00</div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="player-controls">◀ || ▶</div>
+        </div>
+        
+
+    </div>
+    
+
+    
+        <!-- ... batas akhir kotak playlist-container ... -->
+    </div>
+
+    <!-- Tambahan teks nama di bagian bawah halaman -->
+    <div class="footer-name">Chintia Ayu Safitri</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
